@@ -1,0 +1,281 @@
+---
+title: "Mediator and Moderator Variables"
+subtitle: "M11 Article Reading and Summary"
+author: "Timothy Arana"
+date: today
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    embed-resources: true
+
+editor: visual
+---
+
+# Article Overview
+
+**Article:** The Moderator–Mediator Variable Distinction in Social Psychological Research: Conceptual, Strategic, and Statistical Considerations
+
+**Authors:** Reuben M. Baron and David A. Kenny (1986)
+
+**Journal:** Journal of Personality and Social Psychology, 51(6), 1173–1182.
+
+**DOI:** https://doi.org/10.1037/0022-3514.51.6.1173
+
+## Purpose of the Article
+
+Baron and Kenny (1986) examine the differences between moderator and mediator variables in social psychological research.
+
+The authors argue that these concepts are often confused, even though they serve different purposes in explaining relationships between variables.
+
+Their main objective is to clarify these differences at three levels:
+
+- **Conceptual:** Understanding what moderators and mediators represent.
+- **Strategic:** Determining when researchers should investigate each type of variable.
+- **Statistical:** Selecting appropriate methods to test moderation and mediation.
+
+## Main Argument
+
+The central argument is that moderators and mediators should not be treated as interchangeable concepts.
+
+A moderator helps explain **when or under what conditions** a relationship occurs, while a mediator helps explain **how or why** that relationship occurs.
+
+Understanding this distinction allows researchers to develop stronger theoretical explanations and choose more appropriate statistical analyses.
+
+# Moderator Variables
+
+## Definition and Purpose
+
+Baron and Kenny (1986) define a moderator as a variable that changes the strength or direction of the relationship between an independent variable and a dependent variable.
+
+Moderators help researchers understand **when, under what conditions, or for whom** a relationship occurs.
+
+A moderator can be categorical, such as gender or group membership, or continuous, such as age or reward level.
+
+## How Moderation Works
+
+Moderation occurs when the relationship between a predictor (X) and an outcome (Y) depends on a third variable (Z).
+
+For example, the relationship between advertising exposure and purchase intention might be stronger among highly engaged consumers than among less engaged consumers.
+
+In this example:
+
+- **Independent Variable (X):** Advertising exposure
+- **Dependent Variable (Y):** Purchase intention
+- **Moderator (Z):** Consumer engagement
+
+This is an illustrative marketing example, not a finding from the article.
+
+## Statistical Testing of Moderation
+
+Baron and Kenny explain that moderation is commonly tested through interaction effects.
+
+For continuous variables, researchers can use a regression model:
+
+$$
+Y = \beta_0 + \beta_1X + \beta_2Z + \beta_3XZ + \varepsilon
+$$
+
+The interaction term (XZ) determines whether the relationship between X and Y changes depending on Z.
+
+A statistically significant interaction coefficient provides evidence of moderation.
+
+For categorical predictors and moderators, researchers may use factorial ANOVA to examine interaction effects.
+
+## Key Takeaway
+
+The main purpose of moderation analysis is to identify the conditions under which a relationship becomes stronger, weaker, or changes direction.
+
+In digital marketing, moderation analysis can help identify which customer segments respond differently to advertising campaigns, promotional offers, or marketing messages.
+
+# Mediator Variables
+
+## Definition and Purpose
+
+Baron and Kenny (1986) describe a mediator as a variable that explains the process through which an independent variable influences a dependent variable.
+
+While moderators explain **when or for whom** an effect occurs, mediators explain **how or why** it occurs.
+
+Mediation involves a causal pathway in which the independent variable influences the mediator, which subsequently influences the outcome.
+
+## How Mediation Works
+
+A basic mediation model involves three variables:
+
+- **Independent Variable (X):** The predictor.
+- **Mediator (M):** The mechanism explaining the relationship.
+- **Dependent Variable (Y):** The outcome.
+
+For example, advertising exposure may increase brand trust, which may subsequently increase purchase intention.
+
+In this illustrative example, brand trust serves as the mediator because it explains how advertising exposure may influence purchase intention.
+
+## Statistical Testing of Mediation
+
+Baron and Kenny propose a series of regression analyses to evaluate mediation.
+
+**Step 1: Test the relationship between X and Y.**
+
+Determine whether the independent variable predicts the dependent variable.
+
+**Step 2: Test the relationship between X and M.**
+
+Determine whether the independent variable predicts the proposed mediator.
+
+**Step 3: Include X and M as predictors of Y.**
+
+Determine whether the mediator predicts the outcome while controlling for the independent variable.
+
+Evidence supporting mediation occurs when the mediator predicts the outcome and the relationship between X and Y becomes weaker after introducing the mediator.
+
+## Complete vs. Partial Mediation
+
+**Complete Mediation:** The relationship between X and Y is reduced to zero after accounting for the mediator.
+
+**Partial Mediation:** The relationship between X and Y decreases but remains present after accounting for the mediator.
+
+Baron and Kenny recognize that partial mediation may be more realistic because behavioral outcomes often have multiple causes.
+
+## Important Statistical Considerations
+
+The authors identify several challenges when testing mediation:
+
+- Measurement error can distort estimates of mediation effects.
+- Correlation between predictors and mediators can reduce statistical power.
+- Researchers must carefully consider the assumed causal direction.
+- Regression results alone do not automatically establish causality.
+
+The article also discusses the Sobel test as a method for evaluating the statistical significance of an indirect effect.
+
+## Key Takeaway
+
+Mediation analysis helps researchers investigate the mechanisms underlying relationships between variables.
+
+In digital marketing, this approach can help explain why advertising campaigns influence consumer behavior, such as whether increased brand trust or positive attitudes contribute to purchase intentions.
+
+# Mediators vs. Moderators
+
+## Key Differences
+
+Baron and Kenny (1986) emphasize that mediators and moderators serve different theoretical and statistical purposes.
+
+| Characteristic | Moderator | Mediator |
+|---|---|---|
+| Main Question | When or for whom? | How or why? |
+| Purpose | Changes the strength or direction of a relationship | Explains the mechanism behind a relationship |
+| Relationship | Interacts with the independent variable | Connects the independent variable to the outcome |
+| Statistical Approach | Interaction effects in regression or ANOVA | Regression-based pathway analysis |
+| Research Focus | Identifying conditions and subgroups | Understanding underlying processes |
+| Marketing Example | Consumer engagement changes advertising effectiveness | Brand trust explains how advertising affects purchase intention |
+
+## Combining Moderation and Mediation
+
+Baron and Kenny explain that moderation and mediation can operate within the same theoretical model.
+
+For example, a researcher might investigate whether advertising effectiveness differs across consumer segments while also examining whether brand trust explains the relationship between advertising exposure and purchase intention.
+
+This approach allows researchers to understand both the conditions under which an effect occurs and the mechanisms responsible for it.
+
+The authors discuss how moderation can lead researchers to identify potential mediators and how mediators can suggest interventions that change relationships.
+
+## Strategic Implications
+
+The article identifies different situations in which each approach may be useful.
+
+**Moderation:** Particularly useful when relationships are weak, inconsistent, or differ across groups.
+
+**Mediation:** Particularly useful when researchers want to explain an established relationship by identifying the underlying mechanism.
+
+Understanding these distinctions helps researchers select appropriate variables, research designs, and statistical procedures.
+
+## Key Takeaway
+
+Moderators identify the conditions under which relationships vary, while mediators explain the processes that produce those relationships.
+
+Using both approaches can provide a more complete understanding of consumer behavior and improve the development of marketing strategies.
+
+# Applications to Digital Marketing
+
+## Understanding Consumer Behavior
+
+Baron and Kenny's (1986) framework can help marketing researchers better understand the relationships between marketing activities and consumer behavior.
+
+**Moderation Example:** Consumer involvement may influence how strongly advertising exposure affects purchase intention.
+
+**Mediation Example:** Brand trust may explain how advertising exposure influences purchase intention.
+
+These examples illustrate how marketers can investigate both the conditions and mechanisms behind consumer decisions.
+
+## Application to Marketing Analytics
+
+Understanding mediation and moderation can improve how marketers interpret statistical models.
+
+- **Moderation:** Helps identify customer segments that respond differently to marketing strategies.
+- **Mediation:** Helps explain the psychological processes influencing customer decisions.
+- **Combined Models:** Allow researchers to investigate both questions within the same study.
+
+These approaches can support more targeted marketing strategies and better-informed business decisions.
+
+# Personal Reflection
+
+## What I Learned
+
+The most important lesson I learned is that mediation and moderation answer fundamentally different research questions.
+
+Before reviewing this article, I primarily understood regression as a method for identifying relationships between variables. Baron and Kenny (1986) helped me recognize that researchers must also consider the theoretical mechanisms and conditions underlying those relationships.
+
+I also learned that statistical significance alone is insufficient to establish a causal explanation. Researchers must carefully consider their study design, variable measurements, and assumptions.
+
+## Relevance to My Career
+
+As a Digital Marketing graduate student, I can apply these concepts to customer analytics, consumer research, and marketing campaign evaluation.
+
+For example, moderation analysis could help identify which customer segments respond most strongly to advertising, while mediation analysis could help explain whether brand trust contributes to purchase intentions.
+
+Understanding these distinctions will help me develop stronger research questions and communicate marketing insights more effectively.
+
+# Conclusion
+
+Baron and Kenny (1986) provide an important framework for understanding how mediator and moderator variables function in psychological research.
+
+The article emphasizes that moderators explain when or under what conditions relationships occur, while mediators explain the mechanisms through which those relationships develop.
+
+**Key Takeaways:**
+
+- Moderators influence the strength or direction of relationships.
+- Mediators explain the processes connecting predictors to outcomes.
+- Moderation is commonly tested through interaction effects.
+- Mediation involves examining relationships among predictors, mediators, and outcomes.
+- Both concepts can be combined to develop more comprehensive research models.
+
+Overall, the article demonstrates why researchers must distinguish between mediation and moderation when developing hypotheses, selecting statistical methods, and interpreting findings.
+
+# Reference
+
+Baron, R. M., & Kenny, D. A. (1986). The moderator–mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations. *Journal of Personality and Social Psychology, 51*(6), 1173–1182.
+
+[View Original Article](https://doi.org/10.1037/0022-3514.51.6.1173)
+
+# Appendix
+
+## GitHub Repository
+
+[View M11 Article Summary Repository](https://github.com/tarana7/M11-Mediator-Moderator)
+
+## GitHub Pages
+
+[View Published M11 Article Summary](https://tarana7.github.io/M11-Mediator-Moderator/)
+
+## Assignment Information
+
+**Assignment:** M11 Article Reading and Summary: Mediator/Moderation
+
+**Course:** IBM 6500, Cal Poly Pomona
+
+**Author:** Timothy Arana
+
+**Source:** Baron and Kenny (1986)
